@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc073071b13acd846be64eba7ca5ed2b, type: 3}
+  m_Name: Crop_Corn
+  m_EditorClassIdentifier: Assembly-CSharp::Farm.Data.CropData
+  cropName: 
+  growingSeasons: 2
+  stages:
+  - label: Seed
+    tile: {fileID: 11400000, guid: ffb61bafd60e34d42b635dc6fd4b415c, type: 2}
+    daysToNextStage: 1
+  - label: Sprout
+    tile: {fileID: 11400000, guid: 8b279da7a59c7ae4cacbbf2a3814f224, type: 2}
+    daysToNextStage: 1
+  - label: Small
+    tile: {fileID: 11400000, guid: 675b6e74ac5436a4bb4b323faf8d5990, type: 2}
+    daysToNextStage: 2
+  - label: Mature
+    tile: {fileID: 11400000, guid: 8d6b9816f521a3048a684b6f3e40570d, type: 2}
+    daysToNextStage: 2
+  - label: Ripe
+    tile: {fileID: 11400000, guid: 024711f64a4816d429ec51fc2fa2b8f9, type: 2}
+    daysToNextStage: 1
+  requiresDailyWater: 1
+  maxDaysWithoutWater: 2
+  harvestItem: {fileID: 11400000, guid: 332bd07a2689a124b92723364b729c68, type: 2}
+  harvestAmountRange: {x: 1, y: 2}
+  isRegrowable: 0
+  regrowToStageIndex: 0

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66246321e68112c43811238356da378f, type: 3}
+  m_Name: Seed_Pumpkin
+  m_EditorClassIdentifier: Assembly-CSharp::Farm.Data.SeedData
+  id: d921ca42-8901-4aa9-84cc-f2acaa275f1d
+  displayName: "H\u1EA1t b\xED ng\xF4"
+  description: 
+  icon: {fileID: -6665646487670195576, guid: cdb788a1dd25a3045b7d95569d5c5171, type: 3}
+  maxStackSize: 99
+  sellPrice: 0
+  cropToPlant: {fileID: 11400000, guid: 4dcf7c7e3b933d04eb625aff672b8c46, type: 2}

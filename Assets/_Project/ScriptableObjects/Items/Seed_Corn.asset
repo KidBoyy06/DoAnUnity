@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66246321e68112c43811238356da378f, type: 3}
+  m_Name: Seed_Corn
+  m_EditorClassIdentifier: Assembly-CSharp::Farm.Data.SeedData
+  id: eef34446-ee74-4a22-b6b2-050d99f67b14
+  displayName: "H\u1EA1t ng\xF4"
+  description: 
+  icon: {fileID: -3125014673610946594, guid: cdb788a1dd25a3045b7d95569d5c5171, type: 3}
+  maxStackSize: 99
+  sellPrice: 0
+  cropToPlant: {fileID: 11400000, guid: 944b9b2ce14a1114988f8460a5d94e9e, type: 2}

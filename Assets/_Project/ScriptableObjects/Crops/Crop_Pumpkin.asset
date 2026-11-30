@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc073071b13acd846be64eba7ca5ed2b, type: 3}
+  m_Name: Crop_Pumpkin
+  m_EditorClassIdentifier: Assembly-CSharp::Farm.Data.CropData
+  cropName: 
+  growingSeasons: 4
+  stages:
+  - label: Seed
+    tile: {fileID: 11400000, guid: 87f0aad76171f284fa1b502dfa5a3c20, type: 2}
+    daysToNextStage: 2
+  - label: Sprout
+    tile: {fileID: 11400000, guid: 564829cdadc3add4eaa7a971cc2e84db, type: 2}
+    daysToNextStage: 2
+  - label: Small
+    tile: {fileID: 11400000, guid: befbfb13dbc1a5e4ea0bb3d07f3da1aa, type: 2}
+    daysToNextStage: 2
+  - label: Mature
+    tile: {fileID: 11400000, guid: 9d24fe832b98a9348a4114173f0c8722, type: 2}
+    daysToNextStage: 2
+  - label: Ripe
+    tile: {fileID: 11400000, guid: 7ebd4ef5522dc14409581cd2f54753c2, type: 2}
+    daysToNextStage: 1
+  requiresDailyWater: 1
+  maxDaysWithoutWater: 2
+  harvestItem: {fileID: 11400000, guid: b2cb86defea50454182d5a5ba9dfee6b, type: 2}
+  harvestAmountRange: {x: 1, y: 1}
+  isRegrowable: 0
+  regrowToStageIndex: 0
